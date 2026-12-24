@@ -26,7 +26,7 @@
 | **Serveur maison** | NAS construit de A à Z, du boîtier imprimé en 3D aux services hébergés | NAS built from the ground up, from the 3D-printed case to the hosted services |
 | **Localux** | Éclairage Matter sur Thread sans cloud, en Rust : 51 ms par commande, reprise après coupure | Cloud-free Matter over Thread lighting, in Rust: 51 ms per command, recovery after power cuts |
 | **The Nano Times** | Quotidien personnel rédigé avec une IA et mis en page en PDF pendant la nuit | Personal daily paper written with AI and typeset as a PDF overnight |
-| **Radio de randonnée** | Carte Meshtastic décrite en Python et routée sous KiCad, encore à corriger et à fabriquer | Meshtastic board described in Python and routed in KiCad, still to be corrected and built |
+| **Radio de randonnée** | Carte Meshtastic à batterie 18650 et recharge solaire, deuxième version, pas encore fabriquée | Meshtastic board with an 18650 battery and solar charging, second version, not built yet |
 | **Carte des vins** | D’un tableau Excel à une carte imprimable, pour le bar Le Ticino à Sion | From an Excel sheet to a printable wine list, for the bar Le Ticino in Sion |
 | **Actionneur épicycloïdal** | Moteur et réducteur à chevrons imprimables pour une jambe de robot, choisis parmi 92 910 calculs, à l’étude | 3D-printable motor and herringbone gearbox for a robot leg, selected from 92,910 calculations, in design |
 | **Ludeka** | Onze jeux dans une app mobile, avec énigmes générées à solution unique | Eleven games in one mobile app, with generated single-solution puzzles |
