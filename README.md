@@ -10,7 +10,7 @@ Right now I’m working on **[Triforium](https://github.com/Arnvalen/triforium-n
 
 - [Localux](https://arnvalen.ch/en/projects/localux.html), smart lighting without the cloud, run from a Raspberry Pi
 - [A self-contained LoRa radio node](https://arnvalen.ch/en/projects/meshtastic.html), a Meshtastic device to send messages in the mountains where there is no signal
-- [A planetary actuator for a legged robot](https://arnvalen.ch/en/projects/actionneur.html) that can be 3D printed
+- [A 3D-printed planetary actuator](https://arnvalen.ch/en/projects/actionneur.html)
 - [The Nano Times](https://arnvalen.ch/en/projects/nanotimes.html), my morning paper written by an AI overnight
 
 And some I did with other students at EPFL:
